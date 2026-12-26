@@ -36,7 +36,7 @@ Download video: Just ask 'Download video X'
 Search and get magnet link for torrent files: Just ask 'Magnet Link for X' 
 
 .....many more to come!
-### [More about me](https://albinpraveen.ml)
+### [More about me](https://albinpraveen.com)
 ### [Telegram](https://t.me/i_am_albin_praveen)
 
 
